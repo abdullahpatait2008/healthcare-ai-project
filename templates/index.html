@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Medicare - Healthcare AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+     <header>
+        <div class="logo"> Medicare</div>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+
+            <button class="login-btn">Login</button>
+        </nav>
+     </header>
+
+     <!--hero section-->
+     <section class="hero">
+
+        <div class="hero-text">
+
+            <p class="small-tittle">SMART HEALTHCARE</p>
+            <h1>
+                Your Health,
+                <span>Our Priority,</span>
+            </h1>
+
+            <p>
+                A smart healthcare platform that helps you
+                understand health risks, find useful information
+                and manage healthcare services.
+            </p>
+
+            <div class="hero-button">
+                <a href="#services" class="primary-btn">
+                    Explore Services
+                </a>
+                <a href="#about" class="secondary-btn">
+                    Learn More
+                </a>
+            </div>
+        </div>
+
+        <div class="doctor-card">
+            <div class="doctor-icon"></div>
+            <h3>AI Healthcare Assistance</h3>
+            <p>Smart tools for better healthcare decisions.</p>
+        </div>
+        
+     </section>
+     
+     <!--Services-->
+     <section class="services" id="services">
+        <h2>Our Healthcare Services</h2>
+
+        <p class="section-description">
+            Explore our smart healthcare features.
+        </p>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <div class="icon"></div>
+                <h3>Diabetes Risk</h3>
+                <p>
+                    Enter health information and get an
+                    education risk estimate.
+                </p>
+                <button>Check Risk</button>
+            </div>
+            
+            <div class="service-card">
+                <div class="icon"></div>
+                <h3>Heart Risk</h3>
+                <p>
+                    Analyze selected health parameters
+                    using a machine-learning model.
+                </p>
+                <button>Check Risk</button> 
+                
+                <div class="service-card">
+                    <div class="icon"></div>
+                    <h3>Appointments</h3>
+                    <p>
+                        Manage appointments and estimate
+                        expected waiting time.
+                    </p>
+                    
+                    <button>Book Now</button>
+                </div>
+                
+            </div>
+        </section>
+        
+        <!--About-->
+        <section class="about" id="about">
+
+            <div>
+                <h2>Why Choose Medicare?</h2>
+
+                <p>
+                    MediCare combines a simple web interface
+                    with Python-based healthcare tools and
+                    machine-learning models.
+                </p>
+            </div>
+            
+            <div class="features">
+
+                <p> Easy to use</p>
+                <p> Python powered</p>
+                <p> Machine-learning features</p>
+                <p> Healthcare information</p>
+            </div>
+        </section>
+        
+        <!--Footer-->
+        <footer id="contact">
+
+            <h3>Medicare</h3>
+
+            <p>
+                Smart healthcare technology for education use.
+            </p>
+                 2026 MediCare
+            </p>
+        
+        </footer>
+        
+    </body>
+    </html>    
